@@ -28,21 +28,29 @@ I don't wait for permission to build. I find the gap, define the system, design 
 
 <table>
   <tr>
-    <td align="center" width="25%">
-      <h3>323</h3>
-      <sub>commits · solo-built</sub>
+    <td align="center" width="25%" style="background-color:#f6f8fa; padding:18px 10px;">
+      <sub>📝 <b>CODE</b></sub>
+      <h2>323</h2>
+      <b>commits</b><br>
+      <sub>every line written by me</sub>
     </td>
-    <td align="center" width="25%">
-      <h3>13</h3>
-      <sub>tagged releases · v1.0 → v2.3.01</sub>
+    <td align="center" width="25%" style="background-color:#f6f8fa; padding:18px 10px;">
+      <sub>🏷️ <b>RELEASES</b></sub>
+      <h2>13</h2>
+      <b>tagged versions</b><br>
+      <sub>v1.0 → v2.3.01</sub>
     </td>
-    <td align="center" width="25%">
-      <h3>1,923</h3>
-      <sub>reported clones · 352 unique</sub>
+    <td align="center" width="25%" style="background-color:#f6f8fa; padding:18px 10px;">
+      <sub>⭐ <b>REACH</b></sub>
+      <h2>1,923</h2>
+      <b>clones</b><br>
+      <sub>352 unique · reported</sub>
     </td>
-    <td align="center" width="25%">
-      <h3>0</h3>
-      <sub>network calls · local-first</sub>
+    <td align="center" width="25%" style="background-color:#f6f8fa; padding:18px 10px;">
+      <sub>🔒 <b>PRIVACY</b></sub>
+      <h2>0</h2>
+      <b>network calls</b><br>
+      <sub>100% offline · local-first</sub>
     </td>
   </tr>
 </table>
