@@ -27,11 +27,33 @@
 I don't wait for permission to build. I find the gap, define the system, design the architecture, write the code, and ship the release. Every line of Pytalon's code is mine — AI is a tool I direct, never the author.
 
 <div align="center">
-  <img
-    src="https://raw.githubusercontent.com/acubura/acubura/main/assets/pytalon-stats.svg"
-    alt="Pytalon Repository Statistics"
-    width="100%"
-  />
+
+### 📊 PYTALON — PROJECT INSIGHTS
+
+<br>
+
+<a href="https://github.com/Vexqyn/pytalon-assistant">
+<img src="https://img.shields.io/badge/💻_CODE-325_commits-2563EB?style=for-the-badge&labelColor=111827" />
+</a>
+&nbsp;
+<a href="https://github.com/Vexqyn/pytalon-assistant/releases">
+<img src="https://img.shields.io/badge/🚀_RELEASES-13_versions-7C3AED?style=for-the-badge&labelColor=111827" />
+</a>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/🌍_REACH-1%2C923_clones-16A34A?style=for-the-badge&labelColor=111827" />
+&nbsp;
+<img src="https://img.shields.io/badge/🛡️_PRIVACY-0_network_calls-0891B2?style=for-the-badge&labelColor=111827" />
+
+<br><br>
+
+<sub>✍️ Every line written by me &nbsp; • &nbsp; 🏷️ v1.0 → v2.3.01</sub>
+
+<br>
+
+<sub>👥 352 unique cloners · Reported &nbsp; • &nbsp; 🔒 100% Offline · Local-first</sub>
+
 </div>
 
 ---
