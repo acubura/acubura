@@ -48,13 +48,13 @@ I don't wait for permission to build. I find the gap, define the system, design 
 
 <br><br>
 
-<sub>✍️ Every line written by me &nbsp; • &nbsp; 🏷️ v1.0 → v2.3.01</sub>
+<p>
+  <b>✍️ Every line written by me &nbsp; • &nbsp; 🏷️ v1.0 → v2.3.01</b>
+</p>
 
-<br>
-
-<sub>👥 352 unique cloners · Reported &nbsp; • &nbsp; 🔒 100% Offline · Local-first</sub>
-
-</div>
+<p>
+  <b>👥 352 unique cloners · Reported &nbsp; • &nbsp; 🔒 100% Offline · Local-first</b>
+</p>
 
 ---
 
